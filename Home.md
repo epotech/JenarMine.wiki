@@ -1,9 +1,10 @@
 # JenarMine wiki
 
+#### 配布アプリケーション
+* [v1.0.0(Windows 64bit版)](/wiki/dist/JenarMine-win32-x64.zip)
+* [v1.0.0(Windows 32bit版)](/wiki/dist/JenarMine-win32-ia32.zip)
+
 #### チームカラー
 <pre>
 #BF7785
 </pre>
-
-#### 配布アプリケーション
-* [v1.0.0](/wiki/dist/ファイル名)
